@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Learn about Bantay Alert System for Hinunangan and find its Privacy Policy, Terms and Conditions, and data-deletion instructions.">
+  <title>Home | Bantay Alert System</title>
+  <style>
+    :root { color-scheme: light dark; --canvas: #f6f8fb; --surface: #fff;
+      --text: #14213d; --muted: #44546b; --primary: #003770;
+      --soft: #e7f0fb; --on-soft: #14213d; --button-text: #fff; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body { margin: 0; color: var(--text); background: var(--canvas);
+      font: 1rem/1.65 Inter, 'Segoe UI', system-ui, sans-serif; overflow-wrap: anywhere; }
+    a { color: var(--primary); text-underline-offset: 4px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary);
+      outline-offset: 4px; border-radius: 4px; }
+    .skip { position: absolute; left: 20px; top: -120px; z-index: 2;
+      padding: 12px 16px; background: var(--soft); }
+    .skip:focus { top: 12px; }
+    .site-header, main, .site-footer { width: min(100%, 1080px); margin: auto;
+      padding-left: 24px; padding-right: 24px; }
+    .site-header { display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px 32px; padding-top: 20px; padding-bottom: 20px; }
+    .brand { display: inline-flex; align-items: center; min-height: 44px;
+      font-size: 1.125rem; font-weight: 700; text-decoration: none; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+    .site-nav a { display: inline-flex; align-items: center; min-height: 44px;
+      padding: 8px 12px; border-radius: 8px; color: var(--muted);
+      font-size: .9375rem; text-decoration: none; }
+    .site-nav a:hover, .site-nav a[aria-current="page"] { background: var(--soft); color: var(--primary); }
+    main { padding-top: 32px; padding-bottom: 48px; }
+    main:focus { outline: none; }
+    .reading { max-width: 680px; margin: auto; }
+    h1, h2, h3 { line-height: 1.3; font-weight: 600; }
+    h1 { margin: 0 0 16px; font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -.025em; }
+    h2 { margin: 0 0 12px; font-size: 1.375rem; }
+    h3 { margin: 0 0 8px; font-size: 1.0625rem; }
+    p { margin: 0 0 16px; }
+    .lead { color: var(--muted); font-size: 1.125rem; line-height: 1.65; }
+    .updated { margin: 20px 0 28px; font-size: .875rem; color: var(--muted); }
+    section { margin: 0 0 36px; scroll-margin-top: 24px; }
+    ul, ol { padding-left: 24px; margin: 0 0 16px; }
+    li { padding-left: 4px; margin-bottom: 12px; }
+    strong { font-weight: 600; }
+    .note, .contact { background: var(--soft); color: var(--on-soft);
+      padding: 24px; border-radius: 12px; margin: 24px 0 32px; }
+    .note h2, .contact h2 { font-size: 1.125rem; }
+    .note > :last-child, .contact > :last-child { margin-bottom: 0; }
+    .contents { margin: 24px 0 32px; }
+    summary { cursor: pointer; padding: 12px 0; font-weight: 600; color: var(--primary); }
+    .contents ul { list-style: none; margin: 4px 0 0; padding: 0; }
+    .contents li { margin: 0; padding: 0; }
+    .contents a { display: inline-block; padding: 10px 0; min-height: 44px; }
+    .button { display: inline-flex; justify-content: center; align-items: center;
+      min-height: 48px; padding: 12px 20px; border-radius: 8px; text-align: center;
+      background: var(--primary); color: var(--button-text); font-weight: 600; text-decoration: none; }
+    .button:hover { text-decoration: underline; }
+    .small { font-size: .875rem; color: var(--muted); }
+    .steps { padding-left: 28px; }
+    .steps > li { padding-left: 8px; margin-bottom: 24px; }
+    .steps > li::marker { color: var(--primary); font-weight: 600; }
+    .steps p { margin-bottom: 8px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      align-items: start; gap: 48px; margin: 16px 0 48px; }
+    .hero .note { margin: 4px 0 0; }
+    .home-intro { max-width: 600px; }
+    .documents { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 16px; }
+    .documents li { margin: 0; padding: 0; }
+    .document-link { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+      align-items: baseline; gap: 12px 24px; padding: 24px; border-radius: 12px;
+      background: var(--surface); text-decoration: none; }
+    .document-link strong { font-size: 1.125rem; }
+    .document-link span { color: var(--muted); }
+    .document-link:hover { background: var(--soft); }
+    .document-link:hover strong { text-decoration: underline; }
+    .home-contact { max-width: 680px; margin-top: 40px; }
+    .site-footer { padding-top: 8px; padding-bottom: 32px; color: var(--muted); font-size: .875rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 12px; }
+    .footer-links a { display: inline-block; min-height: 44px; padding: 10px 0; }
+    .back { display: inline-block; padding: 12px 0; min-height: 44px; }
+    @media (max-width: 760px) {
+      .site-header, main, .site-footer { padding-left: 20px; padding-right: 20px; }
+      .site-header { gap: 8px; }
+      .site-nav { width: 100%; margin-left: -12px; }
+      main { padding-top: 24px; }
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 0; margin-bottom: 36px; }
+      .document-link { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 20px; }
+      .note, .contact { padding: 20px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --canvas: #121212; --surface: #1e1e1e; --text: #e6e6e6;
+        --muted: #b8b8b8; --primary: #8bbef1; --soft: #29343f;
+        --on-soft: #e6e6e6; --button-text: #102d48; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      :root { --canvas: #fff; --surface: #fff; --text: #111; --muted: #333;
+        --primary: #111; --soft: #eee; --on-soft: #111; --button-text: #fff; }
+      .site-header, .site-footer, .skip, .contents, .back { display: none; }
+      main, .reading { max-width: none; width: 100%; padding: 0; }
+      .hero { display: block; }
+      h2, h3 { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Bantay Alert System</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy_policy.html">Privacy Policy</a>
+      <a href="data_deletion.html">Data Deletion</a>
+      <a href="terms-of-service.html">Terms</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <div class="hero">
+      <div class="home-intro">
+        <h1>Community alerts and emergency reporting for Hinunangan.</h1>
+        <p class="lead">Bantay Alert helps residents report incidents, follow community alerts, and access disaster-safety information. Authorized administrators use the control room to review reports and coordinate response information.</p>
+        <p>This website provides application information, legal documents, and a way to contact the application administrator.</p>
+      </div>
+      <aside class="note" aria-labelledby="emergency-title">
+        <h2 id="emergency-title">During an emergency</h2>
+        <p>Contact the appropriate emergency authority directly. Bantay Alert supplements official emergency channels.</p>
+        <p>This website and the support email are not emergency reporting channels.</p>
+      </aside>
+    </div>
+    <section aria-labelledby="documents-title">
+      <h2 id="documents-title">Your information and your choices</h2>
+      <p class="lead">Read how the application handles information, understand its terms, or request deletion of your data.</p>
+      <ul class="documents">
+        <li><a class="document-link" href="privacy_policy.html"><strong>Privacy Policy</strong><span>Information processed, its uses, service providers, and your privacy choices.</span></a></li>
+        <li><a class="document-link" href="data_deletion.html"><strong>Data Deletion</strong><span>How to request removal of your account information or data received through Facebook Login.</span></a></li>
+        <li><a class="document-link" href="terms-of-service.html"><strong>Terms and Conditions</strong><span>Responsibilities and conditions for using the mobile app and administrator control room.</span></a></li>
+      </ul>
+    </section>
+    <section class="home-contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact the application administrator</h2>
+      <p>For application support, policy questions, or requests about your personal data, email <a href="mailto:codemindsquad@gmail.com">codemindsquad@gmail.com</a>.</p>
+      <p>Please do not send passwords, verification codes, or unnecessary sensitive information.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Legal and support">
+      <a href="privacy_policy.html">Privacy Policy</a>
+      <a href="data_deletion.html">Data Deletion</a>
+      <a href="terms-of-service.html">Terms and Conditions</a>
+      <a href="mailto:codemindsquad@gmail.com">Contact support</a>
+    </nav>
+    <p>Bantay Alert System &middot; Community alerts and emergency reporting for Hinunangan.</p>
+  </footer>
+</body>
+</html>
+
